@@ -5,7 +5,7 @@
 
 | Proto      | Recv-Q     |
 |:----------:|:----------:|
-| `string`<ul><li>tcp</li><li>tcp6</li></ul> | `number` |
+| `string`<ul style="alrign: right;"><li>tcp</li><li>tcp6</li></ul> | `number` |
 
 ## macOS
 ## Windows
