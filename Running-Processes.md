@@ -32,6 +32,12 @@ This will give the opened windows when on linux distro for xWin. This in combina
       fi
     done
 
+**Output**
+    windowId: 0x3000001 |; processId:  2033 |; processName: /usr/share/code/code
+/usr/share/code/code
+/usr/share/code/code |; windowTitle:  "get_namesandprocesses.sh - Documents - Visual Studio Code"
+
+
 ## macOS
 ### `?`
 
