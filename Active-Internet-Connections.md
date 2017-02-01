@@ -3,9 +3,11 @@
 ## Linux
 * `netstat -pant`
 
+
+
 | Proto      | Recv-Q     |
 |:----------:|:----------:|
-| `string`<ul style="alrign: right;"><li>tcp</li><li>tcp6</li></ul> | `number` |
+| `string`<br/>- tcp<br/>- tcp6 | `number` |
 
 ## macOS
 ## Windows
