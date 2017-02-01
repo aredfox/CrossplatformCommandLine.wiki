@@ -2,6 +2,7 @@
 
 ## Linux
 * `netstat -pant`
+
 | Proto         | Recv-Q        |
 |:-------------:|:-------------:|
 | * tcp         | right-aligned |
