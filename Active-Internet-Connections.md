@@ -5,9 +5,9 @@
 
 
 
-| Proto      | Recv-Q     |
-|:----------:|:----------:|
-| `string`<br/>- tcp<br/>- tcp6 | `number` |
+| Proto      | Recv-Q     | Send-Q     | Local Address | Foreign Address  | State      | PID/Program name |
+|:----------:|:----------:|:----------:|:-------------:|:----------------:|:----------:|:----------------:|
+| `string`<br/>- tcp<br/>- tcp6 | `number` | `ip:port` | `ip:port` | `string` | `number/string`
 
 ## macOS
 ## Windows
