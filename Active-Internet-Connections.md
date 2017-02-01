@@ -18,6 +18,9 @@
 [Source](http://www.computerhope.com/unix/unetstat.htm) of table naming information.
 
 ## macOS
+### `netstat -anW -f inet`
+
+
 ## Windows
 ### `netstat -ano`
 
