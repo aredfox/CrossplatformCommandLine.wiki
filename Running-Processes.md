@@ -11,9 +11,9 @@
 
 | Image Name    | PID        | Session Name | Session# | Mem Usage          | User Name   | CPU Time  | Window Title |
 |:-------------:|:----------:|:------------:|:--------:|:------------------:|:-----------:|:---------:|:------------:|
-| `string`      | `number`   | `string`     | `number` | `number` `string`  | `string`    | `time`*   | `string`     |
+| `string`      | `number`   | `string`     | `number` | `number` `string`  | `string`    | `time`(*1)   | `string`     |
 
-*`time`: `number`:`number`:`number` (e.g.: `0:01:56`).
+(*1)`time`: `number`:`number`:`number` (e.g.: `0:01:56`).
 
 ### `tasklist /v /fo list`
 Same as above, but in a list format.
