@@ -44,6 +44,7 @@ For each window that gets fetched the script will produce the following output:<
 This will give the running 'commands' on the machine
 ### `ps wacux | grep -v grep | grep -v "ps waux" | grep -v awk | awk '{ print $2 " |; " $11 }'`
 This will onlu print the command (short names) and the process id attached to it
+### nodejs package [node-window-listing](https://github.com/Vegard-/node-window-listing)
 
 ## Windows
 ### `tasklist /v /fo table`
