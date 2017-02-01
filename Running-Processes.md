@@ -8,7 +8,7 @@ This will give the opened windows when on linux distro for xWin. This in combina
 
 #### Getting names and proces names based on the opened windows
 **Running it from terminal**<br/>
-    bash nameofscript.sh
+`bash nameofscriptbelow.sh`
 
 **Script Code**
 
@@ -33,9 +33,10 @@ This will give the opened windows when on linux distro for xWin. This in combina
     done
 
 **Output**
-    windowId: 0x3000001 |; processId:  2033 |; processName: /usr/share/code/code
+For each window that gets fetched the script will produce the following output:<br/>
+`windowId: 0x3000001 |; processId:  2033 |; processName: /usr/share/code/code
 /usr/share/code/code
-/usr/share/code/code |; windowTitle:  "get_namesandprocesses.sh - Documents - Visual Studio Code"
+/usr/share/code/code |; windowTitle:  "get_namesandprocesses.sh - Documents - Visual Studio Code"`
 
 
 ## macOS
