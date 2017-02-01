@@ -6,10 +6,7 @@
 | Proto          | Recv-Q        |
 |:--------------:|:-------------:|
 | `string`       | `number`      |
-| <ul>           |               |
-|  <li>tcp</li>  |               |
-|  <li>tcp6</li> |               |
-| </ul>          |               |
+| <ul><li>tcp</li><li>tcp6</li></ul> | |
 
 ## macOS
 ## Windows
