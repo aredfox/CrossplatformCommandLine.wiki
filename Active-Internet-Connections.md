@@ -23,4 +23,4 @@
 
 | Proto      | Local Address | Foreign Address  | State      | PID              |
 |:----------:|:-------------:|:----------------:|:----------:|:----------------:|
-| `string`   | `ip:port`     | `ip:port`        | `string`   | `number/string`  |
+| `string`   | `ip:port`     | `ip:port`        | `string`   | `number`         |
