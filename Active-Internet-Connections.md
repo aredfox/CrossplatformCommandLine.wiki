@@ -3,10 +3,13 @@
 ## Linux
 * `netstat -pant`
 
-| Proto         | Recv-Q        |
-|:-------------:|:-------------:|
-| * tcp         | right-aligned |
-| * tcp6        |               |
+| Proto          | Recv-Q        |
+|:--------------:|:-------------:|
+| `string`       | `number`      |
+| <ul>           |               |
+|  <li>tcp</li>  |               |
+|  <li>tcp6</li> |               |
+| </ul>          |               |
 
 ## macOS
 ## Windows
