@@ -2,7 +2,7 @@
 
 ## Linux
 ### `xwininfo -tree -root | grep "SomethingToSearchFor"`
-This will give the opened windows when on linux distro for xWin
+This will give the opened windows when on linux distro for xWin. This in combination with `xprop id %windows id (sth like 0x600052% | grep _NET_WM_PID | cut -d'=' -f2` will return the main PID of the application.
 
 ## macOS
 ### `?`
