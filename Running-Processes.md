@@ -7,8 +7,8 @@ This will give the opened windows when on linux distro for xWin. This in combina
 * `xwininfo -tree -root | grep -w -o "0x[0-9a-zA-Z]*` will give all window ids
 
 #### Getting names and proces names based on the opened windows
-**Running it from terminal**
-`bash nameofscript.sh`
+**Running it from terminal**<br/>
+    bash nameofscript.sh
 
 **Script Code**
 
@@ -18,21 +18,18 @@ This will give the opened windows when on linux distro for xWin. This in combina
 
     for windowid in ${known_windows}
     do
-       #echo "$windowid"
-       pid=$(xprop -id $windowid | grep _NET_WM_PID | cut -d'=' -f2)
-       if ! [ "x$pid" == "x" ]; then
-         pidlength=$(printf "%s" "$pid" | wc -c)
-         if [ $pidlength -gt 3 ]; then
-    
-           #echo "-GET WIN TITLE: $windowid" 
-           title=$(xprop -id $windowid | grep _NET_WM_NAME | cut -d'=' -f2)    
-    
-           #echo "-GET PROCESS NAME: $pid" 
-           process=$(ps -p $pid -o comm=)
-    
-           echo "--RESULT: $windowid -$pid ($process) -$title"
-         fi
-       fi
+      #echo "$windowid"
+      if ! [ "$windowid" == "0x0" ]; then
+        pid=$(xprop -id $windowid | grep _NET_WM_PID | cut -d'=' -f2)
+        if ! [ "x$pid" == "x" ]; then
+          windowidlength=$(printf "%s" "$windowid" | wc -c)
+          if [ $windowidlength -gt 4 ]; then
+            title=$(xprop -id $windowid | grep _NET_WM_NAME | cut -d'=' -f2)    
+            process=$(ps -waux | grep $pid | grep -v grep | awk '{ print $11 }')
+            echo "windowId: $windowid |; processId: $pid |; processName: $process |; windowTitle: $title"
+          fi
+        fi
+      fi
     done
 
 ## macOS
