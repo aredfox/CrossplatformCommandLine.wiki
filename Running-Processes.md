@@ -1,7 +1,8 @@
 **Goal:** To provide an overview of the running processes on the device including *process name* and *process id*.
 
 ## Linux
-### `?`
+### `xwininfo -tree -root | grep "SomethingToSearchFor"`
+This will give the opened windows when on linux distro for xWin
 
 ## macOS
 ### `?`
