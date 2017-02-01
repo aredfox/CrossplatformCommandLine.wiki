@@ -1,7 +1,7 @@
 **Goal:** To provide an overview of connections from the *local address* to the *foreign address*, with the given *port numbers* as well as the *protocol* and *process id* invoking it.
 
 ## Linux
-### `netstat -pantW --inet`
+### `netstat -panW --inet`
 
 | Proto      | Recv-Q     | Send-Q     | Local Address | Foreign Address  | State      | PID/Program name |
 |:----------:|:----------:|:----------:|:-------------:|:----------------:|:----------:|:----------------:|
