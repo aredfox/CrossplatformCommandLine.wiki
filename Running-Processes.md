@@ -42,6 +42,8 @@ For each window that gets fetched the script will produce the following output:<
 ## macOS
 ### `ps waux | grep -v grep | grep -v "ps waux" | grep -v awk | awk '{ print $11 }'`
 This will give the running 'commands' on the machine
+### `ps wacux | grep -v grep | grep -v "ps waux" | grep -v awk | awk '{ print $2 " |; " $11 }'`
+This will onlu print the command (short names) and the process id attached to it
 
 ## Windows
 ### `tasklist /v /fo table`
