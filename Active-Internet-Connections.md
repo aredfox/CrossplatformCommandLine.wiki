@@ -7,7 +7,15 @@
 |:----------:|:----------:|:----------:|:-------------:|:----------------:|:----------:|:----------------:|
 | `string`   | `number`   | `number`   | `ip:port`     | `ip:port`        | `string`   | `number/string`  |
 
+* **Proto**: The protocol used by the socket. This can be one of several values: *tcp, tcp6, udp, raw*.
+* **Recv-Q**: The count of bytes *not copied* by the user program connected to this socket.
+* **Send-Q**: The count of byes *not acknowledged* by the remote host.
+* **Local Address**: Address and port number of the local end of the socket. 
+* **Foreign Address**: analogous to "Local Address".
 * **State**: The state of the socket. Since there are no states in raw mode and usually no states used in UDP, this column may be left blank. Normally this can be one of several values: *ESTABLISHED, SYN_SENT, SYN_REC, FIN_WAIT1, FIN_WAIT2, TIME_WAIT, CLOSE, CLOSE_WAIT, LAST_ACK, LISTEN, CLOSING, UNKNOWN*.
+* **PID/Program name**: Slash-seperated pair of the process id and the process name of the process that owns the socket.
+
+[Source](http://www.computerhope.com/unix/unetstat.htm) of table naming information.
 
 ## macOS
 ## Windows
