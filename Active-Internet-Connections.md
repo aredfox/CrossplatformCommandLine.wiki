@@ -20,9 +20,13 @@
 ## macOS
 ### `netstat -anvW -f inet`
 
-| Proto      | Recv-Q     | Send-Q     | Local Address | Foreign Address  | (state)    | rhiwat   | rhiwat   | pid      | epid     |
+| Proto      | Recv-Q     | Send-Q     | Local Address | Foreign Address  | (state)    | rhiwat   | shiwat   | pid      | epid     |
 |:----------:|:----------:|:----------:|:-------------:|:----------------:|:----------:|:--------:|:--------:|:--------:|:--------:|
-| `string`   | `number`   | `number`   | `ip:port`     | `ip:port`        | `string`   | `number` | `number` | `number` | `number` |
+| `string`   | `number`   | `number`   | `ip.port`     | `ip.port`        | `string`   | `number` | `number` | `number` | `number` |
+
+* **rhiwate**: ??? (undocumented - no info found).
+* **shiwat**: ??? (undocumented - no info found). 
+* **epid**: ??? (undocumentend - no info found).
 
 ## Windows
 ### `netstat -ano`
