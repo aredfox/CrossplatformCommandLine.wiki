@@ -40,7 +40,8 @@ For each window that gets fetched the script will produce the following output:<
 
 
 ## macOS
-### `?`
+### `ps waux | grep -v grep | grep -v "ps waux" | grep -v awk | awk '{ print $11 }'`
+This will give the running 'commands' on the machine
 
 ## Windows
 ### `tasklist /v /fo table`
