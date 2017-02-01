@@ -18,8 +18,11 @@
 [Source](http://www.computerhope.com/unix/unetstat.htm) of table naming information.
 
 ## macOS
-### `netstat -anW -f inet`
+### `netstat -anvW -f inet`
 
+| Proto      | Recv-Q     | Send-Q     | Local Address | Foreign Address  | (state)    | rhiwat   | rhiwat   | pid      | epid     |
+|:----------:|:----------:|:----------:|:-------------:|:----------------:|:----------:|:--------:|:--------:|:--------:|:--------:|
+| `string`   | `number`   | `number`   | `ip:port`     | `ip:port`        | `string`   | `number` | `number` | `number` | `number` |
 
 ## Windows
 ### `netstat -ano`
