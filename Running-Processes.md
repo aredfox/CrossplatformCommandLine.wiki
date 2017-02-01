@@ -3,7 +3,7 @@
 ## Linux
 ### `xwininfo -tree -root | grep "SomethingToSearchFor"`
 This will give the opened windows when on linux distro for xWin. This in combination with 
-* `xprop id %window% id (sth like 0x600052% | grep _NET_WM_PID | cut -d'=' -f2 | grep -oP "^\K.*"` will return the main PID of the application.
+* `xprop -id %window id% (sth like 0x600052% | grep _NET_WM_PID | cut -d'=' -f2 | grep -oP "^\K.*"` will return the main PID of the application.
 * `xwininfo -tree -root | grep -w -o "0x[0-9a-zA-Z]*` will give all window ids
 * 
 
