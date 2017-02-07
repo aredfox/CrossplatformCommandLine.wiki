@@ -38,15 +38,15 @@
 ### Powershell option (includes process name)
 
 ```
-$netstat = netstat -aon | Select-String -Pattern “(TCP|UDP)”
+$netstat = netstat -aon | Select-String -Pattern "(TCP|UDP)"
 $ProcessList = Get-Process
 foreach ($line in $netstat)
 {
-    $SpltArry = $line -split ” “
+    $SpltArry = $line -split " "
     $PD = $spltArry[$spltarry.length – 1]
     $pn = $ProcessList | Where-Object {$_.id -eq $pd } | select processname
-    $SpltArry[$SpltArry.length – 1] = $PD + ” “ + $PN.processname
-    $SpltArry -join ” “
+    $SpltArry[$SpltArry.length – 1] = $PD + "/" + $PN.processname
+    $SpltArry -join " "
 }
 ```
 
