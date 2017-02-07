@@ -34,3 +34,22 @@
 | Proto      | Local Address | Foreign Address  | State      | PID              |
 |:----------:|:-------------:|:----------------:|:----------:|:----------------:|
 | `string`   | `ip:port`     | `ip:port`        | `string`   | `number`         |
+
+### Powershell option (includes process name)
+
+```
+$netstat = netstat -aon | Select-String -Pattern “(TCP|UDP)”
+$ProcessList = Get-Process
+foreach ($line in $netstat)
+{
+    $SpltArry = $line -split ” “
+    $PD = $spltArry[$spltarry.length – 1]
+    $pn = $ProcessList | Where-Object {$_.id -eq $pd } | select processname
+    $SpltArry[$SpltArry.length – 1] = $PD + ” “ + $PN.processname
+    $SpltArry -join ” “
+}
+```
+
+| Proto      | Local Address | Foreign Address  | State      | PID/name          |
+|:----------:|:-------------:|:----------------:|:----------:|:-----------------:|
+| `string`   | `ip:port`     | `ip:port`        | `string`   | `number`/`string` |
