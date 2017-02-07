@@ -37,6 +37,11 @@
 
 ### Powershell option (includes process name)
 
+
+| Proto      | Local Address | Foreign Address  | State      | PID/name          |
+|:----------:|:-------------:|:----------------:|:----------:|:-----------------:|
+| `string`   | `ip:port`     | `ip:port`        | `string`   | `number/string` |
+
 ```
 $netstat = netstat -aon | Select-String -Pattern "(TCP|UDP)"
 $ProcessList = Get-Process
@@ -49,7 +54,3 @@ foreach ($line in $netstat)
     $SpltArry -join " "
 }
 ```
-
-| Proto      | Local Address | Foreign Address  | State      | PID/name          |
-|:----------:|:-------------:|:----------------:|:----------:|:-----------------:|
-| `string`   | `ip:port`     | `ip:port`        | `string`   | `number`/`string` |
